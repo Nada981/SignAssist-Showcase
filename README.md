@@ -40,17 +40,13 @@ Taraf is an advanced end-to-end accessibility platform designed to bridge commun
 
 ---
 
-## 🛠️ Technology Stack
-
-* **Mobile & Frontend:** Flutter (Cross-Platform UI), Unity 3D Engine (Skeleton Visualizer)
-* **AI & NLP Core:** Speech-to-Text (STT), Sentence Transformers (XLM-RoBERTa), Arabic Text Normalization
-* **Backend & API:** Python, FastAPI, Pydantic, Background Tasks
-* **Database & Security:** Supabase (Row-Level Security, Auth, Relational Schema)
-* **RAG Engine & LLMs:** Retrieval-Augmented Generation, Multi-LLM Failover Router (Gemini, Grok, Cohere)
-* **Deployment & Containerization:** Docker, Dockerfile, Hugging Face Spaces
-
+##🛠️ Technology Stack
+- **Mobile & Frontend:** Flutter (Cross-Platform UI), Unity 3D Engine (Skeleton Visualizer)
+- **AI & NLP Core:** Speech-to-Text (STT), Sentence Transformers (XLM-RoBERTa), Arabic Text Normalization
+- **Backend & API:** Python, FastAPI, Pydantic, Background Tasks, FFmpeg
+- **RAG Engine & LLMs:** Retrieval-Augmented Generation, Multi-LLM Failover Router (Gemini, Grok, Cohere)
+- **Deployment & Hosting:** Hugging Face Spaces, Hugging Face Hub
 ---
-
 ## 📄 License & Intellectual Property
 
 © 2025/2026 Taraf Development. All rights reserved.
