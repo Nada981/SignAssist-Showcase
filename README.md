@@ -40,7 +40,7 @@ Taraf is an advanced end-to-end accessibility platform designed to bridge commun
 
 ---
 
-##🛠️ Technology Stack
+## 🛠️ Technology Stack
 
 - **Mobile & Frontend:** Flutter (Cross-Platform UI), Unity 3D Engine (Skeleton Visualizer)
 - **AI & NLP Core:** Speech-to-Text (STT), Sentence Transformers (XLM-RoBERTa), Arabic Text Normalization
